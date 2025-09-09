@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Productos - CatalinaShowroom</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <h1>CatalinaShowroom</h1>
+    <nav>
+      <a href="index.html"><i class="fas fa-home"></i> Inicio</a>
+      <a href="productos.html"><i class="fas fa-tshirt"></i> Productos</a>
+      <a href="contacto.html"><i class="fas fa-envelope"></i> Contacto</a>
+      <a href="ubicacion.html"><i class="fas fa-map-marker-alt"></i> Ubicación</a>
+    </nav>
+  </header>
+
+  <main>
+    <!-- Botón de contacto arriba del título --> <div class="contacto-productos"> <a href="contacto.html" class="btn-contacto"> ✨ ¿Querés hacer un pedido? ¡Escribinos por nuestras redes! ✨ </a> </div>
+   <h2 style="color: #e91e63;"><i class=""></i> BODYS</h2>
+
+    <div class="galeria">
+
+      <!-- Carrusel 1 -->
+      <div class="carrusel" data-productos='[
+        {"src":"images/vestido1.jpg","nombre":"Body Camuflado Verde","precio":"$40.000"},
+        {"src":"images/vestido4.jpg","nombre":"Body Camuflado Verde","precio":"$40.000"}
+      ]'>
+        <img class="activo" src="images/vestido1.jpg" alt="Body Camuflado Verde">
+        <div class="info">
+          <h3>Body Camuflado Verde</h3>
+          <p>$40.000</p>
+          <p class="descripcion">💚 <strong>Body Camuflado Verde</strong> – Atrevido y con estilo. El camuflado que no quiere esconderse, ¡quiere destacar!</p>
+        </div>
+        <button class="prev">‹</button>
+        <button class="next">›</button>
+      </div>
+
+      <!-- Carrusel 2 -->
+      <div class="carrusel" data-productos='[
+        {"src":"images/vestido2.jpg","nombre":"Body Camuflado Amarillo","precio":"$40.000"},
+        {"src":"images/vestido3.jpg","nombre":"Body Camuflado Amarillo","precio":"$40.000"}
+      ]'>
+        <img class="activo" src="images/vestido2.jpg" alt="Body Camuflado Amarillo">
+        <div class="info">
+          <h3>Body Camuflado Amarillo</h3>
+          <p>$40.000</p>
+          <p class="descripcion">✨ <strong>Body Camuflado Amarillo</strong> – Elegancia y actitud en un solo diseño urbano.</p>
+        </div>
+        <button class="prev">‹</button>
+        <button class="next">›</button>
+      </div>
+
+      <!-- Carrusel 3 -->
+      <div class="carrusel" data-productos='[
+        {"src":"images/vestido5.jpg","nombre":"Body Negro","precio":"$40.000"},
+        {"src":"images/vestido6.jpg","nombre":"Body Negro","precio":"$40.000"}
+      ]'>
+        <img class="activo" src="images/vestido5.jpg" alt="Body Camuflado Negro">
+        <div class="info">
+          <h3>Body Negro</h3>
+          <p>$40.000</p>
+          <p class="descripcion">🖤 <strong>Body Negro</strong> – Clásico, audaz y versátil. Perfecto para destacar con elegancia de día o de noche.</p>
+        </div>
+        <button class="prev">‹</button>
+        <button class="next">›</button>
+      </div>
+
+    </div>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+ <!-- Botón para subir -->
+ <button id="scrollToTopBtn" title="Ir arriba" aria-label="Ir arriba">
+  ⬆
+</button>
+
+  <script>
+    const scrollToTopBtn = document.getElementById("scrollToTopBtn");
+
+    // Mostrar botón al bajar más de 100px
+    window.addEventListener("scroll", () => {
+      if (window.pageYOffset > 100) {
+        scrollToTopBtn.style.display = "block";
+      } else {
+        scrollToTopBtn.style.display = "none";
+      }
+    });
+
+    // Subir al hacer clic con animación suave
+    scrollToTopBtn.addEventListener("click", () => {
+      window.scrollTo({
+        top: 0,
+        behavior: "smooth",
+      });
+    });
+  </script>
+
+</body>
+</html>
+</html>

@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Ubicación - CatalinaShowroom</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+  <style>
+    body, html {
+      margin: 0; 
+      padding: 0; 
+      font-family: 'Segoe UI', sans-serif;
+      background-color: #fff0f6;
+      color: #c2185b;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+    }
+    header {
+      background-color: rgba(255, 255, 255, 0.9);
+      padding: 20px;
+      text-align: center;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+      position: sticky;
+      top: 0;
+      z-index: 10;
+    }
+    header h1 {
+      margin: 0;
+      color: #d81b60;
+      font-size: 2.5rem;
+    }
+    nav {
+      margin-top: 10px;
+    }
+    nav a {
+      margin: 0 15px;
+      text-decoration: none;
+      color: #d81b60;
+      font-weight: bold;
+      transition: color 0.3s;
+    }
+    nav a:hover {
+      color: #880e4f;
+    }
+    main {
+      flex: 1;
+      padding: 40px 20px;
+      max-width: 900px;
+      margin: 0 auto;
+      background-color: rgba(255, 255, 255, 0.9);
+      border-radius: 20px;
+      box-shadow: 0 0 15px rgba(0,0,0,0.15);
+      text-align: center;
+    }
+    main h2 {
+      font-size: 2.5rem;
+      margin-bottom: 15px;
+    }
+    main p {
+      font-size: 1.2rem;
+      margin-bottom: 30px;
+      color: #555;
+    }
+    iframe {
+      border: none;
+      border-radius: 15px;
+      width: 100%;
+      max-height: 400px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+    }
+    footer {
+      text-align: center;
+      padding: 15px 10px;
+      font-size: 0.9rem;
+      color: #aaa;
+      background-color: #fce4ec;
+      margin-top: 40px;
+    }
+    @media (max-width: 600px) {
+      main {
+        padding: 20px 10px;
+      }
+      main h2 {
+        font-size: 2rem;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>CatalinaShowroom</h1>
+    <nav>
+      <a href="index.html"><i class="fas fa-home"></i> Inicio</a>
+      <a href="productos.html"><i class="fas fa-tshirt"></i> Productos</a>
+      <a href="contacto.html"><i class="fas fa-envelope"></i> Contacto</a>
+      <a href="ubicacion.html"><i class="fas fa-map-marker-alt"></i> Ubicación</a>
+    </nav>
+  </header>
+
+  <main>
+    <h2>📌 Ubicación</h2>
+    <p>Estamos en el corazón de la ciudad, en un espacio pensado para que vivas la mejor experiencia de moda y estilo. ¡Vení a visitarnos y conocé nuestra showroom en persona!</p>
+    <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3347.279255298431!2d-68.86473402460766!3d-32.97003347306969!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x967e0a55985c9af5%3A0xf60cfd271ad702bd!2sTrinidad%20y%20Tobago%20573%2C%20M5505%20Luj%C3%A1n%20de%20Cuyo%2C%20Mendoza!5e0!3m2!1ses!2sar!4v1748308199965!5m2!1ses!2sar" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+    
+    ></iframe>
+  </main>
+
+  <footer>
+    &copy; 2025 CatalinaShowroom. Todos los derechos reservados.
+  </footer>
+</body>
+</html>

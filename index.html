@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Inicio - CatalinaShowroom</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+  <style>
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body, html {
+      margin: 0;
+      padding: 0;
+      font-family: 'Segoe UI', sans-serif;
+      height: 100%;
+      overflow-x: hidden;
+    }
+
+    /* Video de fondo */
+    .video-fondo {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100vw;
+      height: 100vh;
+      object-fit: cover;
+      z-index: -1;
+    }
+
+    header {
+      background-color: rgba(255, 255, 255, 0.9);
+      padding: 20px;
+      text-align: center;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+      position: relative;
+      z-index: 2;
+    }
+
+    header h1 {
+      color: #d81b60;
+      font-size: 2.5rem;
+    }
+
+    nav {
+      margin-top: 10px;
+    }
+
+    nav a {
+      margin: 0 15px;
+      text-decoration: none;
+      color: #d81b60;
+      font-weight: bold;
+      transition: color 0.3s;
+    }
+
+    nav a:hover {
+      color: #880e4f;
+    }
+
+    section {
+      padding: 80px 20px;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      min-height: 80vh;
+      position: relative;
+      z-index: 2;
+      animation: fadeInUp 1s ease both;
+      opacity: 0;
+    }
+
+    section.visible {
+      opacity: 1;
+    }
+
+    .contenido {
+      text-align: center;
+      max-width: 700px;
+      padding: 30px;
+      background-color: rgba(255, 255, 255, 0.85);
+      border-radius: 20px;
+      box-shadow: 0 0 15px rgba(0,0,0,0.2);
+    }
+
+    .contenido h2 {
+      font-size: 2.5rem;
+      color: #c2185b;
+      margin-bottom: 15px;
+    }
+
+    .contenido p {
+      font-size: 1.2rem;
+      color: #555;
+    }
+
+    .explorar-btn {
+      margin-top: 30px;
+      padding: 12px 24px;
+      background-color: #ec407a;
+      color: white;
+      border: none;
+      border-radius: 25px;
+      font-size: 1rem;
+      cursor: pointer;
+      transition: background-color 0.3s, transform 0.2s;
+    }
+
+    .explorar-btn:hover {
+      background-color: #d81b60;
+      transform: scale(1.05);
+    }
+
+    @keyframes fadeInUp {
+      from { opacity: 0; transform: translateY(40px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    @media (max-width: 768px) {
+      .contenido {
+        padding: 20px;
+      }
+
+      .contenido h2 {
+        font-size: 2rem;
+      }
+    }
+  </style>
+</head>
+<body>
+  <!-- Video de fondo -->
+  <video class="video-fondo" autoplay loop muted playsinline>
+    <source src="videos/video-fondo.mp4" type="video/mp4">
+    Tu navegador no soporta videos HTML5.
+  </video>
+
+  <header>
+    <h1>CatalinaShowroom</h1>
+    <nav>
+      <a href="#inicio"><i class="fas fa-home"></i> Inicio</a>
+      <a href="#productos"><i class="fas fa-tshirt"></i> Productos</a>
+      <a href="#contacto"><i class="fas fa-envelope"></i> Contacto</a>
+      <a href="ubicacion.html"><i class="fas fa-map-marker-alt"></i> Ubicación</a>
+    </nav>
+  </header>
+
+  <section id="inicio">
+    <div class="contenido">
+      <h2>🌸 Bienvenida a CatalinaShowroom</h2>
+      <p>Tu estilo, tu actitud, tu esencia. En CatalinaShowroom creemos en la autenticidad y la belleza de lo único. Descubrí prendas pensadas para realzar tu estilo personal. ✨</p>
+      <button class="explorar-btn" onclick="location.href='#productos'">Explorar productos</button>
+    </div>
+  </section>
+</section>
+
+  <section id="productos">
+    <div class="contenido">
+      <h2>🛍️ Productos</h2>
+      <p>Explorá nuestra colección de bodys, pantalones bordados, conjuntos y más. Todo hecho con amor y estilo.</p>
+      <button class="explorar-btn" onclick="location.href='productos.html'">Ver catálogo</button>
+    </div>
+  </section>
+
+  <section id="contacto">
+    <div class="contenido">
+      <h2>📩 Contacto</h2>
+      <p>¿Tenés alguna consulta o querés hacer un pedido personalizado? Escribinos a través de nuestras redes.</p>
+      <button class="explorar-btn" onclick="location.href='contacto.html'">Ir a contacto</button>
+    </div>
+  </section>
+
+  <section id="Ubicación">
+    <div class="contenido">
+      <h2>🗺️ Ubicación</h2>
+      <p>Visitanos en nuestra tienda física o encontranos en las redes para más información.</p>
+      <button class="explorar-btn" onclick="location.href='ubicacion.html'">Ver ubicacion</button>
+    </div>
+  </section>
+
+  <script>
+    const observer = new IntersectionObserver(
+      entries => {
+        entries.forEach(entry => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add('visible');
+          }
+        });
+      },
+      { threshold: 0.1 }
+    );
+
+    document.querySelectorAll('section').forEach(section => {
+      observer.observe(section);
+    });
+  </script>
+<!-- Columna lateral de redes sociales -->
+<style>
+  .redes-sociales {
+    position: fixed;
+    top: 50%;
+    left: 0;
+    transform: translateY(-50%);
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    z-index: 10;
+  }
+
+  .redes-sociales a {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 45px;
+    height: 45px;
+    background-color: rgba(255, 255, 255, 0.8);
+    color: #d81b60;
+    text-decoration: none;
+    border-radius: 0 10px 10px 0;
+    transition: all 0.3s ease;
+    font-size: 20px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+  }
+
+  .redes-sociales a:hover {
+    background-color: #d81b60;
+    color: white;
+    transform: translateX(5px);
+  }
+</style>
+<div class="redes-sociales">
+  <a href="https://www.instagram.com/catalinashowroom1/" target="_blank" onclick="mostrarMensaje('Ir a Instagram')">
+    <i class="fab fa-instagram"></i>
+  </a>
+  <a href="https://api.whatsapp.com/send/?phone=5492616915524&text&type=phone_number&app_absent=0" target="_blank" onclick="mostrarMensaje('Ir a WhatsApp')">
+    <i class="fab fa-whatsapp"></i>
+  </a>
+</div>
+</body>
+</html>
